@@ -1,4 +1,4 @@
-// ========== TYPING ANIMATION (HOME PAGE) ==========
+//TYPING ANIMATION 
 if (document.getElementById('typed-quote')) {
     new Typed('#typed-quote', {
         strings: [
@@ -12,7 +12,7 @@ if (document.getElementById('typed-quote')) {
     });
 }
 
-// ========== CONFETTI ON "EXPLORE SERVICES" BUTTON (HOME) ==========
+// EXPLORE SERVICES BUTTON 
 const exploreBtn = document.getElementById('exploreBtn');
 if (exploreBtn) {
     exploreBtn.addEventListener('click', function(e) {
@@ -26,7 +26,7 @@ if (exploreBtn) {
     });
 }
 
-// ========== VANILLA TILT (IF LIBRARY LOADED) ==========
+
 if (typeof VanillaTilt !== 'undefined' && document.querySelectorAll("[data-tilt]").length) {
     VanillaTilt.init(document.querySelectorAll("[data-tilt]"), {
         max: 20,
@@ -36,7 +36,7 @@ if (typeof VanillaTilt !== 'undefined' && document.querySelectorAll("[data-tilt]
     });
 }
 
-// Helper: show temporary message (disappears after 3 seconds)
+
 function showTempMessage(elementId, message, isError = false) {
     const msgDiv = document.getElementById(elementId);
     if (!msgDiv) return;
@@ -48,7 +48,7 @@ function showTempMessage(elementId, message, isError = false) {
     }, 3000);
 }
 
-// ========== BOOKING FORM (DYNAMIC SERVICE DROPDOWN + MESSAGES) ==========
+//BOOKING FORM 
 const bookingForm = document.getElementById('bookingForm');
 if (bookingForm) {
     const petTypeSelect = document.getElementById('petType');
@@ -102,7 +102,7 @@ if (bookingForm) {
     });
 }
 
-// ========== FEEDBACK FORM ==========
+// /FEEDBACK FORM /
 const feedbackForm = document.getElementById('feedbackForm');
 if (feedbackForm) {
     const feedbackMessage = document.getElementById('feedbackMessage');
@@ -133,7 +133,7 @@ if (feedbackForm) {
     });
 }
 
-// ========== PAWFOLIO MODAL (LIGHTBOX) ==========
+// PAWFOLIO 
 const imageModal = document.getElementById('imageModal');
 if (imageModal) {
     imageModal.addEventListener('show.bs.modal', function(event) {
@@ -147,7 +147,7 @@ if (imageModal) {
     });
 }
 
-// ========== SMOOTH SCROLL FOR INTERNAL ANCHOR LINKS ==========
+
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
         const href = this.getAttribute('href');
